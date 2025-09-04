@@ -1,4 +1,9 @@
+yfinance
 pandas
 numpy
+scikit-learn
 matplotlib
 seaborn
+pandas-ta
+tqdm
+joblib
