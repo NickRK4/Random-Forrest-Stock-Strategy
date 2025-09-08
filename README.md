@@ -40,4 +40,5 @@ yfinance
 
 ## Data
 
-The strategy uses historical SPY data from 2023-2025, either from the included pickle file or downloaded via yfinance.
+The strategy uses historical SPY data from 2023-2025, 
+either from the included pickle file or downloaded via yfinance.

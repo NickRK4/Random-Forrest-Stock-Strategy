@@ -20,8 +20,8 @@ class SPYTradingStrategy:
         self.max_trade_pct = 0.35
         self.max_high_confidence_pct = 0.50
         self.max_ultra_confidence_pct = 0.60
-        self.trailing_stop_pct = 0.15  # 15% trailing stop to let winners run longer to let winners run
-        self.min_cash_reserve = 0.02  # Only 2% cash reserve for maximum capital deployment
+        self.trailing_stop_pct = 0.15  # 15% trailing stop loss to let winners run longer to let winners run
+        self.min_cash_reserve = 0.02  
         self.model = None
         self.scaler = None
         self.position_entry_price = None
@@ -222,10 +222,10 @@ class SPYTradingStrategy:
             max_trade_size = 0.30  # Max 30% per trade (hard limit)
             print(f"    EXTREME confidence ({confidence:.3f}) - pred: {pred_return:.4f}")
         elif confidence >= 0.98:
-            max_trade_size = 0.30  # Max 30% per trade
+            max_trade_size = 0.30  
             print(f"    Ultra-high confidence ({confidence:.3f}) - pred: {pred_return:.4f}")
         elif confidence >= 0.97:
-            max_trade_size = 0.30  # Max 30% per trade
+            max_trade_size = 0.30  
         else:
             max_trade_size = 0.28  # Near max for all trades
         
